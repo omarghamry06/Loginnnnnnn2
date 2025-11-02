@@ -1,0 +1,94 @@
+ body {
+  margin: 0;
+  padding: 0;
+    min-height: 100vh;
+  background-image: url("OIP.webp");
+  background-size:cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  
+}
+
+.box {
+  width: 300px;
+  margin:10% 33%;
+  background-color: rgba(111, 111, 156, 0.286);
+  background-position: center;
+  text-align: left;
+  padding: 3%;
+  border-radius: 50px;
+  box-shadow: 0 0 10px rgba(7, 7, 7, 0.5);
+}
+
+.login {
+  text-shadow: 2px 4px 3px rgba(84, 84, 84, 0.74);
+  color: white;
+  font-style: oblique;
+  font-family:'Times New Roman', Times, serif;
+}
+
+.email,
+.pass {
+  width: 240px;
+  margin: 5px 30px 0 ;
+  padding: 5px;
+  background-color: white;
+  color: rgb(0, 0, 0);
+  border-radius: 20px;
+  border: none;
+}
+
+.l {
+  background-color: rgba(0, 0, 255, 0.667);
+  color: white;
+  padding: 6px 70px;
+  margin:20px 30px;
+
+  border-radius: 20px;
+  border: none;
+  width: 250px;
+  
+
+  
+}
+
+.special {
+  color: aliceblue;
+  padding: 25px;
+  text-decoration: none;
+  font-size: 13px;
+  
+  
+}
+.text_email,
+.text_pass{
+  color: aliceblue;
+  margin: 0 24px ;
+}
+div p{
+  text-align: center;
+  color: aliceblue;
+}
+ .apple,
+ .goog,
+ .face{
+  margin:0 30px;
+ width:35px;
+  border-radius: 10px;
+
+ }
+ .input{
+  margin-bottom: 10px;
+ }
+.email:hover,
+.pass:hover {
+    border:  1.5px solid white;
+    background-color: rgba(255, 255, 255, 0.571); 
+    
+    /* transition: all 10s ease; */
+}
+
+
+
+
